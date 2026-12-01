@@ -12,7 +12,7 @@ authors:
     given-names: Henry
     orcid: "https://orcid.org/0000-0003-2271-4517"
 version: "2"
-doi: "10.5281/zenodo.24585892"
+doi: "10.5281/zenodo.24585891"
 date-released: 2026-11-28
 license: MIT
 repository-code: "https://github.com/HenryXRD/TOPAS-inp-Limits"

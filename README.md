@@ -1,6 +1,6 @@
 # TOPAS-inp-Limits
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24585892.svg)](https://doi.org/10.5281/zenodo.24585892)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24585891.svg)](https://doi.org/10.5281/zenodo.24585891)
 
 Batch insertion of `min`/`max` limits for unit cell, crystallite size, strain and preferred-orientation parameters in TOPAS `.inp` files, plus a check that each phase's unit cell is refined and constrained as its space group requires. Optional switches add fixed preferred-orientation lines in likely directions (smart PO) and fill in missing `beq` values.
 
@@ -214,7 +214,7 @@ The script prints:
 
 ## How to cite
 
-Spratt, H. *TOPAS-inp-Limits* (software). Zenodo. https://doi.org/10.5281/zenodo.24585892
+Spratt, H. *TOPAS-inp-Limits* (software). Zenodo. https://doi.org/10.5281/zenodo.24585891
 
 GitHub's **Cite this repository** button (from `CITATION.cff`) gives the same citation in APA and BibTeX formats.
 
